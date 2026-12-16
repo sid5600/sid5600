@@ -1,118 +1,190 @@
 # 💫 SIDDHANT | Developer Profile
 
-![Animated Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=SIDDHANT&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20%E2%80%A2%20LEARNING%20%E2%80%A2%20EVOLVING&descAlignY=58&descSize=15)
 
-![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=CSE+Undergraduate+%7C+AI%2FML;Exploring+Artificial+Intelligence;Building+Projects+and+Learning+by+Doing;Turning+Ideas+into+Code)
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=CSE+Undergraduate+%7C+Software+Development;Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Data+Science;Building+Projects+and+Learning+by+Doing;Turning+Ideas+into+Code](https://readme-typing-svg.demolab.com/?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=650\&lines=CSE+Undergraduate+%7C+Software+Development;Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Data+Science;Building+Projects+and+Learning+by+Doing;Turning+Ideas+into+Code)" />
+\</p>
 
 ---
 
 ## `$ whoami`
 
-I'm a third-year Computer Science undergraduate interested in **Artificial Intelligence, Machine Learning, and Data Science**.
+I'm a third-year Computer Science undergraduate interested in **Software Development, Artificial Intelligence, Machine Learning, and Data Science**.
 
 I enjoy exploring technology, building practical projects, experimenting with new ideas, and continuously improving my development skills.
 
 ```python
 class Siddhant:
     role = "CSE Undergraduate"
-    interests = ["AI/ML", "Data Science", "Software Development"]
+    interests = [
+        "Software Development",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Science",
+        "Business Intelligence"
+    ]
     mindset = "Learn. Build. Improve. Repeat."
 
     def current_goal(self):
-        return "Building projects and becoming a better developer."
+        return "Become a skilled Software Developer."
 ```
 
 ## ⚡ Currently Exploring
 
+- Software Engineering and Development
+- Backend and Full-Stack Development
 - Artificial Intelligence and Machine Learning
-- Data Science and analytical techniques
-- Software development and programming fundamentals
-- Building practical projects
+- Data Science and Business Intelligence
+- Data Structures and Algorithms
+- Building practical, real-world applications
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 
-### Data Science & Machine Learning
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-white?style=for-the-badge&logo=matplotlib&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### Database & Design
+\
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Express](https://img.shields.io/badge/Adobe%20Express-FF0000?style=for-the-badge&logo=adobeexpress&logoColor=white)
+
+### 🌐 Frontend Development
+
+
+
+
+
+
+\
+
+
+### ⚙️ Backend Development
+
+
+
+
+
+\
+
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+
+
+
+
+\
+
+
+### 📊 Data Science & Analytics
+
+
+
+
+
+\
+
+
+### 📈 Business Intelligence & Data Visualization
+
+
+
+\
+
+
+### 🗄️ Databases & Storage
+
+
+
+
+
+
+\
+
+
+### ☁️ DevOps, Cloud & Tools
+
+
+
+
+
+
+
+
+
+\
+
+
+### 🧪 APIs & Testing
+
+
+\
+
+
+### 🎨 UI/UX & Creative Tools
+
+
+
+
+
+\
+
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Compliment Generator
+### 01. Python Task Manager
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/sid5600/web_dev_learning_compliment-generator)
+A Python task management application featuring task creation, viewing, completion, deletion, JSON persistence, automated tests, and a terminal-based UI.
 
-A lightweight JavaScript web application using array-based randomization and dynamic DOM rendering. Users can generate, filter, and share compliments across multiple categories. Includes daily compliments and persistent user submissions using LocalStorage.
+**Tech Stack:** Python · JSON · Textual · Rich · Unittest
 
-**Tech:** HTML · CSS · JavaScript · LocalStorage
 
-### 02. Python Task Manager
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/sid5600/Python-Task-Manager)
+### 02. Compliment Generator
 
-A Python-based task management application with CRUD operations, JSON persistence, automated tests, and a Textual terminal interface.
+A web application that generates random compliments, supports category filtering, and allows users to share compliments through the Web Share API or clipboard.
 
-**Tech:** Python · JSON · Textual · Rich · Unittest
+**Tech Stack:** HTML · CSS · JavaScript
 
----
 
-## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=sid5600&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+### 03. Automated File Organizer
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=sid5600&theme=tokyonight&hide_border=true)
+A Python utility that automatically organizes files into folders based on their extensions. Includes duplicate filename handling, folder validation, confirmation prompts, and processing reports.
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=sid5600&theme=tokyonight&hide_border=true&layout=compact&langs_count=8)
+**Tech Stack:** Python · pathlib · shutil · Exception Handling
+
+
 
 ---
 
-## 🏆 GitHub Trophies
+## 📊 GitHub Statistics
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=sid5600&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sid5600&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=sid5600\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF\&icon_color=8B5CF6)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sid5600&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF](https://github-readme-stats.vercel.app/api/top-langs/?username=sid5600\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF)" height="165"/> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sid5600&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=8B5CF6&currStreakLabel=00D4FF](https://streak-stats.demolab.com?user=sid5600\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D4FF\&fire=8B5CF6\&currStreakLabel=00D4FF)" /> \</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jacked_nerd_20)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/siddhant-kumar-singh-459056343)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/sidddddhant)
-[![X](https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jogo2345)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:clashoflucifer0@gmail.com)
+\<p align="center">   \<a href="[https://www.linkedin.com/in/siddhant-kumar-singh-459056343/](https://www.linkedin.com/in/siddhant-kumar-singh-459056343/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://www.instagram.com/jacked_nerd_20/](https://www.instagram.com/jacked_nerd_20/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a>   \<a href="[https://x.com/jogo2345](https://x.com/jogo2345)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)"/>   \</a> \</p>
+
+\<p align="center">   📧 \<b>Email:\</b> clashoflucifer0\@gmail.com \</p>
 
 ---
 
-![Profile Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:090979&height=120&section=footer)
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:302b63,100:00d4ff\&height=100\&section=footer)"/>
+\</p>
 
-**"The best way to predict the future is to build it."**
+\<p align="center">
+&#x20; \<b>Learn. Build. Improve. Repeat.\</b>
+\</p>
